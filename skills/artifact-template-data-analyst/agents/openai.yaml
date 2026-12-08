@@ -1,0 +1,7 @@
+interface:
+  display_name: "赵文杰 Data Analyst 中文简历"
+  short_description: "Create documents with the 赵文杰 Data Analyst 中文简历 template"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-data-analyst to create a document with this template."
+policy:
+  allow_implicit_invocation: true
